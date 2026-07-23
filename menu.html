@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>The Menu — Al Sufra | This Friday's Selection</title>
+<meta name="description" content="This Friday's menu at Al Sufra: Lamb Kebabs Meal R90, Chicken Tikka Cubes Meal R80, plus extras. Order on WhatsApp, collect in Johannesburg South 17:00–19:00." />
+<link rel="canonical" href="https://alsufrarestaurant.example/menu.html" />
+<meta name="robots" content="index, follow" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Al Sufra" />
+<meta property="og:title" content="The Menu — Al Sufra" />
+<meta property="og:description" content="This Friday's menu: Lamb Kebabs Meal R90, Chicken Tikka Cubes Meal R80, plus extras." />
+<meta property="og:url" content="https://alsufrarestaurant.example/menu.html" />
+<meta property="og:image" content="https://alsufrarestaurant.example/brand_assets/dish-chicken-tikka.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="The Menu — Al Sufra" />
+<meta name="twitter:description" content="This Friday's menu: Lamb Kebabs Meal R90, Chicken Tikka Cubes Meal R80, plus extras." />
+<meta name="twitter:image" content="https://alsufrarestaurant.example/brand_assets/dish-chicken-tikka.jpg" />
+
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='6' fill='%23000'/%3E%3Ccircle cx='20' cy='16' r='9' fill='none' stroke='%23C9A24B' stroke-width='1.6'/%3E%3Cpath d='M20 26v-9M20 17c-2 0-4-1.6-4.2-3.7 1 1.5 2.4 2.2 3.6 2.1-.9-1.2-.7-2.9.2-4 .7 1.2.8 2.6 0 3.7 1.6-.7 3.2 0 3.8 1.4-1.4.6-2.9 0-3.4-1' stroke='%23C9A24B' stroke-width='1.3' fill='none'/%3E%3C/svg%3E" />
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Karla:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          ink: '#000000',
+          inkraise: '#141210',
+          inkraise2: '#1D1A15',
+          gold: '#C9A24B',
+          goldbright: '#E8C077',
+          golddeep: '#7C5E28',
+          cream: '#F5F0E6',
+          muted: '#9A8F7E',
+        },
+        fontFamily: {
+          display: ['"Bodoni Moda"', 'serif'],
+          sans: ['"Karla"', 'sans-serif'],
+        },
+      },
+    },
+  };
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { background: #000000; }
+  ::selection { background: #C9A24B; color: #000000; }
+  a, button { -webkit-tap-highlight-color: transparent; }
+
+  .fx { transition: transform .4s cubic-bezier(.16,1,.3,1), opacity .4s cubic-bezier(.16,1,.3,1), box-shadow .4s cubic-bezier(.16,1,.3,1), background-color .3s ease, border-color .3s ease, color .3s ease; }
+  .lift:hover { transform: translateY(-4px); }
+
+  .skip-link { position: absolute; left: 1rem; top: -3rem; background: #E8C077; color: #000; padding: .6rem 1rem; border-radius: .5rem; font-weight: 700; z-index: 100; transition: top .2s ease; }
+  .skip-link:focus { top: 1rem; }
+
+  .noise { position: fixed; inset: 0; pointer-events: none; z-index: 40; opacity: .035; mix-blend-mode: overlay; background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>"); }
+
+  .card-shadow { box-shadow: 0 24px 48px -24px rgba(0,0,0,.85), 0 0 0 1px rgba(201,162,75,.16); }
+
+  .btn-primary { background: linear-gradient(155deg, #E8C077, #C9A24B 55%, #7C5E28); color: #14110A; box-shadow: 0 14px 30px -12px rgba(201,162,75,.5), 0 1px 0 rgba(255,255,255,.35) inset; }
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 20px 38px -14px rgba(201,162,75,.65), 0 1px 0 rgba(255,255,255,.4) inset; }
+  .btn-primary:active { transform: translateY(0); }
+  .btn-ghost { border: 1px solid rgba(201,162,75,.35); color: #F5F0E6; }
+  .btn-ghost:hover { border-color: rgba(201,162,75,.7); background: rgba(201,162,75,.08); }
+
+  a:focus-visible, button:focus-visible { outline: 2px solid #E8C077; outline-offset: 3px; border-radius: 4px; }
+
+  #nav.scrolled { background-color: rgba(0,0,0,.86); backdrop-filter: blur(10px); border-bottom-color: rgba(201,162,75,.16); }
+  .nav-link { color: rgba(245,240,230,.7); }
+  .nav-link:hover { color: #F5F0E6; }
+  .nav-link.active { color: #C9A24B; }
+
+  .reveal { opacity: 0; transform: translateY(24px); }
+  .reveal.in-view { opacity: 1; transform: translateY(0); transition: opacity .9s cubic-bezier(.19,1,.22,1), transform .9s cubic-bezier(.19,1,.22,1); }
+  .reveal.d1.in-view { transition-delay: .1s; }
+  .reveal.d2.in-view { transition-delay: .2s; }
+
+  .img-tint { position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,.6), rgba(0,0,0,0) 55%); }
+  .img-gold { position: absolute; inset: 0; background: linear-gradient(155deg, rgba(201,162,75,.22), rgba(0,0,0,.05) 60%); mix-blend-mode: multiply; }
+
+  .price-tag { border: 1.5px solid rgba(201,162,75,.6); box-shadow: 0 0 0 5px rgba(201,162,75,.06); }
+
+  /* Fixed background photo — sits behind the entire page (z-index:-1 keeps
+     it below normal-flow content without needing to touch every section). */
+  .scene-bg { position: fixed; inset: 0; z-index: -1; }
+  .scene-bg img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; }
+  .scene-bg .scrim { position: absolute; inset: 0; background: rgba(0,0,0,.8); }
+  .bg-inkraise, .bg-inkraise2 { background-color: rgba(20,18,16,.86) !important; backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
+
+  .extra-card { border-right: 1px dashed rgba(201,162,75,.2); }
+  .extra-card:nth-child(2n) { border-right: none; }
+  .extra-card { border-bottom: 1px dashed rgba(201,162,75,.2); padding-bottom: 1.5rem; }
+  .extra-card:nth-child(n+5) { border-bottom: none; padding-bottom: 0; }
+  @media (min-width: 640px) {
+    .extra-card:nth-child(2n) { border-right: 1px dashed rgba(201,162,75,.2); }
+    .extra-card:nth-child(3n) { border-right: none; }
+    .extra-card:nth-child(n+4) { border-bottom: none; padding-bottom: 0; }
+    .extra-card:nth-child(n+5) { border-bottom: 1px dashed rgba(201,162,75,.2); padding-bottom: 1.5rem; }
+  }
+  @media (min-width: 768px) {
+    .extra-card { border-bottom: none !important; padding-bottom: 0 !important; }
+    .extra-card:nth-child(3n) { border-right: 1px dashed rgba(201,162,75,.2); }
+    .extra-card:last-child { border-right: none; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; }
+  }
+</style>
+</head>
+<body class="text-cream antialiased font-sans">
+<a href="#main" class="skip-link">Skip to content</a>
+<div class="noise"></div>
+<div class="scene-bg" aria-hidden="true">
+  <img src="brand_assets/background-sufra-spread.jpg" alt="" />
+  <div class="scrim"></div>
+</div>
+
+<!-- NAV -->
+<header id="nav" class="fx fixed top-0 inset-x-0 z-50 border-b border-transparent">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 h-20 flex items-center justify-between">
+    <a href="index.html" class="flex items-center">
+      <img src="brand_assets/logo-mark.png" alt="Al Sufra" class="h-14 w-auto" />
+    </a>
+    <nav class="hidden md:flex items-center gap-10 text-[13px] font-bold tracking-[0.1em] uppercase" aria-label="Primary">
+      <a href="index.html" class="nav-link fx">Home</a>
+      <a href="menu.html" class="nav-link active fx">Menu</a>
+      <a href="index.html#order" class="nav-link fx">Order</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="https://wa.me/27665235565" target="_blank" rel="noopener" class="hidden md:inline-flex btn-primary fx rounded-full px-5 py-2.5 text-[12.5px] font-bold tracking-[0.06em] uppercase">Order on WhatsApp</a>
+      <button id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileMenu" class="md:hidden fx w-10 h-10 flex items-center justify-center rounded-full border border-gold/25 text-gold shrink-0">
+        <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav id="mobileMenu" class="md:hidden hidden flex-col gap-1 px-6 pb-6 text-sm font-bold tracking-[0.06em] uppercase bg-black/95 backdrop-blur border-t border-gold/12" aria-label="Mobile">
+    <a href="index.html" class="nav-link fx py-3">Home</a>
+    <a href="menu.html" class="nav-link active fx py-3">Menu</a>
+    <a href="index.html#order" class="nav-link fx py-3">Order</a>
+    <a href="https://wa.me/27665235565" target="_blank" rel="noopener" class="btn-primary fx rounded-full px-5 py-3 text-center mt-3">Order on WhatsApp</a>
+  </nav>
+</header>
+
+<script>
+  const nav = document.getElementById('nav');
+  addEventListener('scroll', () => nav.classList.toggle('scrolled', scrollY > 40), { passive: true });
+  const navToggle = document.getElementById('navToggle');
+  const mobileMenu = document.getElementById('mobileMenu');
+  navToggle.addEventListener('click', () => {
+    const isOpen = !mobileMenu.classList.contains('hidden');
+    mobileMenu.classList.toggle('hidden');
+    mobileMenu.classList.toggle('flex');
+    navToggle.setAttribute('aria-expanded', String(!isOpen));
+  });
+</script>
+
+<main id="main">
+
+<!-- MENU HERO -->
+<section class="relative pt-36 pb-14 md:pt-44 md:pb-16 text-center">
+  <div class="relative reveal max-w-2xl mx-auto px-6">
+    <p class="text-[13px] font-bold tracking-[0.22em] uppercase text-gold mb-5">This Friday's Selection</p>
+    <h1 class="font-display text-cream text-[2.75rem] md:text-[4rem] leading-[1.05] tracking-[-0.01em]">The Menu</h1>
+  </div>
+
+  <div class="relative reveal d1 mt-9 max-w-lg mx-auto px-6">
+    <div class="bg-inkraise border border-gold/15 rounded-2xl card-shadow flex divide-x divide-gold/15">
+      <div class="flex-1 px-6 py-5 flex items-center gap-3">
+        <svg viewBox="0 0 24 24" class="w-6 h-6 text-gold shrink-0" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 7v5l3.5 2"/></svg>
+        <p class="text-[13px] font-bold text-cream text-left">Order by Friday<br/>Latest 10AM</p>
+      </div>
+      <div class="flex-1 px-6 py-5 flex items-center gap-3">
+        <svg viewBox="0 0 24 24" class="w-6 h-6 text-gold shrink-0" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 16V7a1 1 0 0 1 1-1h9v10"/><path d="M13 10h4l3 3v3h-2"/><circle cx="7.5" cy="17.5" r="1.7"/><circle cx="17" cy="17.5" r="1.7"/></svg>
+        <p class="text-[13px] font-bold text-cream text-left">Collect Fri 17&ndash;19h<br/>JHB South</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- THE TWO MEALS -->
+<section class="max-w-6xl mx-auto px-6 lg:px-10 py-16 md:py-20">
+  <div class="grid md:grid-cols-2 gap-8">
+
+    <div class="reveal rounded-2xl border border-gold/15 bg-inkraise card-shadow overflow-hidden">
+      <div class="relative aspect-[4/3] border-b-2 border-gold/20 bg-white/[0.02] flex items-center justify-center">
+        <p class="font-display text-2xl text-cream">Lamb Kebabs</p>
+      </div>
+      <div class="p-7 md:p-8">
+        <div class="flex items-start justify-between gap-4 mb-2">
+          <p class="text-[11px] font-bold tracking-[0.22em] uppercase text-muted">Meal</p>
+          <span class="font-display text-xl text-gold shrink-0">R90</span>
+        </div>
+        <h2 class="font-display text-3xl text-cream mb-3 tracking-[-0.01em]">Lamb Kebabs</h2>
+        <p class="text-muted leading-[1.7] text-[15px]">Two juicy flame-grilled home-made lamb kebabs, served with garlic butter naan bread, fresh cucumber onion salad, hummus dip and chips.</p>
+        <a href="https://wa.me/27665235565?text=Hi%2C%20I%27d%20like%20to%20order%20the%20Lamb%20Kebabs%20Meal" target="_blank" rel="noopener" class="btn-primary fx rounded-full px-6 py-3.5 mt-6 inline-flex font-bold text-sm tracking-[0.04em] uppercase">Order This &middot; R90</a>
+      </div>
+    </div>
+
+    <div class="reveal d1 rounded-2xl border border-gold/15 bg-inkraise card-shadow overflow-hidden">
+      <div class="relative aspect-[4/3] border-b-2 border-gold/20 bg-white/[0.02] flex items-center justify-center">
+        <p class="font-display text-2xl text-cream">Chicken Tikka Cubes</p>
+      </div>
+      <div class="p-7 md:p-8">
+        <div class="flex items-start justify-between gap-4 mb-2">
+          <p class="text-[11px] font-bold tracking-[0.22em] uppercase text-muted">Meal</p>
+          <span class="font-display text-xl text-gold shrink-0">R80</span>
+        </div>
+        <h2 class="font-display text-3xl text-cream mb-3 tracking-[-0.01em]">Chicken Tikka Cubes</h2>
+        <p class="text-muted leading-[1.7] text-[15px]">Tender flame-grilled chicken tikka cubes, served with garlic butter naan bread, fresh cucumber onion salad, tzatziki dip and chips.</p>
+        <a href="https://wa.me/27665235565?text=Hi%2C%20I%27d%20like%20to%20order%20the%20Chicken%20Tikka%20Cubes%20Meal" target="_blank" rel="noopener" class="btn-primary fx rounded-full px-6 py-3.5 mt-6 inline-flex font-bold text-sm tracking-[0.04em] uppercase">Order This &middot; R80</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- EXTRAS -->
+<section class="max-w-5xl mx-auto px-6 lg:px-10 py-16 md:py-20">
+  <div class="reveal text-center mb-14">
+    <p class="text-[11px] font-bold tracking-[0.22em] uppercase text-muted mb-3">Add To Your Order</p>
+    <h2 class="font-display text-3xl md:text-4xl text-cream tracking-[-0.01em]">Extras</h2>
+  </div>
+
+  <div class="reveal d1 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-y-10">
+    <div class="extra-card flex flex-col items-center px-3 text-center">
+      <div class="w-20 h-20 md:w-24 md:h-24 rounded-full border-2 border-gold/25 bg-white/[0.02] card-shadow mb-4 flex items-center justify-center">
+        <p class="font-display text-cream text-sm">Naan</p>
+      </div>
+      <p class="font-display text-cream text-[15px] leading-tight">Garlic Butter<br>Naan Bread</p>
+      <span class="mt-3 font-bold text-gold text-sm">R12</span>
+    </div>
+    <div class="extra-card flex flex-col items-center px-3 text-center">
+      <div class="w-20 h-20 md:w-24 md:h-24 rounded-full border-2 border-gold/25 bg-white/[0.02] card-shadow mb-4 flex items-center justify-center">
+        <p class="font-display text-cream text-sm">Kebab</p>
+      </div>
+      <p class="font-display text-cream text-[15px] leading-tight">Lamb Kebab</p>
+      <span class="mt-3 font-bold text-gold text-sm">R35</span>
+    </div>
+    <div class="extra-card flex flex-col items-center px-3 text-center">
+      <div class="w-20 h-20 md:w-24 md:h-24 rounded-full border-2 border-gold/25 bg-white/[0.02] card-shadow mb-4 flex items-center justify-center">
+        <p class="font-display text-cream text-sm">Tikka</p>
+      </div>
+      <p class="font-display text-cream text-[15px] leading-tight">Chicken Tikka<br>Cubes</p>
+      <span class="mt-3 font-bold text-gold text-sm">R30</span>
+    </div>
+    <div class="extra-card flex flex-col items-center px-3 text-center">
+      <div class="w-20 h-20 md:w-24 md:h-24 rounded-full border-2 border-gold/25 bg-white/[0.02] card-shadow mb-4 flex items-center justify-center">
+        <p class="font-display text-cream text-sm">Chips</p>
+      </div>
+      <p class="font-display text-cream text-[15px] leading-tight">Chips</p>
+      <span class="mt-3 font-bold text-gold text-sm">R18</span>
+    </div>
+    <div class="extra-card flex flex-col items-center px-3 text-center">
+      <div class="w-20 h-20 md:w-24 md:h-24 rounded-full border-2 border-gold/25 bg-white/[0.02] card-shadow mb-4 flex items-center justify-center">
+        <p class="font-display text-cream text-sm">Hummus</p>
+      </div>
+      <p class="font-display text-cream text-[15px] leading-tight">Hummus</p>
+      <span class="mt-3 font-bold text-gold text-sm">R20</span>
+    </div>
+    <div class="extra-card flex flex-col items-center px-3 text-center">
+      <div class="w-20 h-20 md:w-24 md:h-24 rounded-full border-2 border-gold/25 bg-white/[0.02] card-shadow mb-4 flex items-center justify-center">
+        <p class="font-display text-cream text-sm">Tzatziki</p>
+      </div>
+      <p class="font-display text-cream text-[15px] leading-tight">Tzatziki</p>
+      <span class="mt-3 font-bold text-gold text-sm">R15</span>
+    </div>
+  </div>
+</section>
+
+<!-- CLOSING CTA -->
+<footer class="relative bg-inkraise border-t border-gold/15 overflow-hidden mt-8">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 py-20 relative">
+    <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-10 pb-16 border-b border-gold/12">
+      <div>
+        <p class="text-[13px] font-bold tracking-[0.22em] uppercase text-gold mb-3">This Friday, Not Every Day</p>
+        <h2 class="font-display text-4xl md:text-5xl text-cream">Get your order in.</h2>
+      </div>
+      <a href="https://wa.me/27665235565" target="_blank" rel="noopener" class="btn-primary fx rounded-full px-8 py-5 font-bold tracking-[0.05em] uppercase text-base flex items-center gap-3">
+        <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.5 0-10 4.5-10 10 0 1.77.46 3.45 1.27 4.9L2 22l5.25-1.38a9.97 9.97 0 0 0 4.79 1.22c5.5 0 10-4.5 10-10s-4.5-10.99-10-10.84Zm5.85 14.2c-.25.7-1.45 1.35-2 1.42-.5.07-1.13.1-1.83-.11-.42-.13-.96-.3-1.65-.6-2.9-1.25-4.8-4.15-4.94-4.35-.15-.2-1.18-1.57-1.18-3 0-1.42.75-2.12 1.02-2.4.27-.28.6-.35.8-.35h.57c.18 0 .43-.07.67.51.25.6.85 2.08.92 2.23.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.31.32-.13.63.18.3.8 1.32 1.72 2.14 1.18 1.05 2.18 1.38 2.5 1.53.32.15.5.13.68-.08.18-.2.78-.9.98-1.22.2-.3.4-.25.68-.15.28.1 1.77.84 2.08 1 .3.15.5.22.58.35.07.15.07.83-.2 1.53Z"/></svg>
+        +27 66 523 5565
+      </a>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 py-16 border-b border-gold/12">
+      <div>
+        <img src="brand_assets/logo-lockup.png" alt="Al Sufra — Mediterranean, Flame Grilled, Home-Made, Halaal" class="w-40 mb-5" />
+      </div>
+      <div>
+        <p class="text-[11px] font-bold tracking-[0.15em] uppercase text-gold mb-5">Menu</p>
+        <ul class="space-y-3 text-muted text-sm">
+          <li><a href="menu.html" class="fx hover:text-cream">Lamb Kebabs Meal</a></li>
+          <li><a href="menu.html" class="fx hover:text-cream">Chicken Tikka Cubes Meal</a></li>
+          <li><a href="menu.html" class="fx hover:text-cream">Extras</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="text-[11px] font-bold tracking-[0.15em] uppercase text-gold mb-5">Info</p>
+        <ul class="space-y-3 text-muted text-sm">
+          <li>Order by Friday, latest 10AM</li>
+          <li>Collect Friday 17:00&ndash;19:00</li>
+          <li>Johannesburg South</li>
+        </ul>
+      </div>
+      <div>
+        <p class="text-[11px] font-bold tracking-[0.15em] uppercase text-gold mb-5">Follow</p>
+        <a href="https://instagram.com/alsufrarestaurant" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-muted text-sm fx hover:text-cream">
+          <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg>
+          alsufrarestaurant
+        </a>
+      </div>
+    </div>
+
+    <div class="py-8 flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
+      <p class="text-[11px] font-bold tracking-[0.15em] uppercase text-muted">Flame Grilled &middot; 100% Homemade &middot; Made With Love</p>
+      <p class="text-muted text-xs">&copy; 2026 Al Sufra Restaurant. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+</main>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Menu",
+  "name": "Al Sufra — This Friday's Selection",
+  "hasMenuSection": [{
+    "@type": "MenuSection",
+    "name": "Meals",
+    "hasMenuItem": [
+      { "@type": "MenuItem", "name": "Lamb Kebabs Meal", "description": "Two flame-grilled home-made lamb kebabs, garlic butter naan, cucumber onion salad, hummus and chips.", "offers": { "@type": "Offer", "price": "90", "priceCurrency": "ZAR" } },
+      { "@type": "MenuItem", "name": "Chicken Tikka Cubes Meal", "description": "Flame-grilled chicken tikka cubes, garlic butter naan, cucumber onion salad, tzatziki and chips.", "offers": { "@type": "Offer", "price": "80", "priceCurrency": "ZAR" } }
+    ]
+  }, {
+    "@type": "MenuSection",
+    "name": "Extras",
+    "hasMenuItem": [
+      { "@type": "MenuItem", "name": "Garlic Butter Naan Bread", "offers": { "@type": "Offer", "price": "12", "priceCurrency": "ZAR" } },
+      { "@type": "MenuItem", "name": "Lamb Kebab", "offers": { "@type": "Offer", "price": "35", "priceCurrency": "ZAR" } },
+      { "@type": "MenuItem", "name": "Chicken Tikka Cubes", "offers": { "@type": "Offer", "price": "30", "priceCurrency": "ZAR" } },
+      { "@type": "MenuItem", "name": "Chips", "offers": { "@type": "Offer", "price": "18", "priceCurrency": "ZAR" } },
+      { "@type": "MenuItem", "name": "Hummus", "offers": { "@type": "Offer", "price": "20", "priceCurrency": "ZAR" } },
+      { "@type": "MenuItem", "name": "Tzatziki", "offers": { "@type": "Offer", "price": "15", "priceCurrency": "ZAR" } }
+    ]
+  }]
+}
+</script>
+
+<script>
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => { if (e.isIntersecting) e.target.classList.add('in-view'); });
+  }, { threshold: .15 });
+  document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+</script>
+</body>
+</html>
